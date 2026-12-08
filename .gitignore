@@ -1,0 +1,12 @@
+# 编译输出目录
+cmake-build-*/
+
+# CLion / IDE 配置目录
+.idea/
+
+# 构建产物
+bin/
+*.exe
+
+# uic 自动生成的头文件（编译时由 Qt 工具链生成）
+ui_*.h
